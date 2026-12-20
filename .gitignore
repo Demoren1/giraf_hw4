@@ -1,0 +1,12 @@
+data/
+models/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+runs/
+adapters/
+*.log
+*.part
+*.zip

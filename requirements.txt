@@ -1,0 +1,11 @@
+torch==2.14.1
+transformers==5.27.0
+peft==0.22.0
+accelerate==1.16.0
+matplotlib==3.11.2
+fla-core==0.6.1; sys_platform == "linux"
+trl==1.19.0
+datasets==5.2.0
+mlx==0.33.0; sys_platform == "darwin"
+mlx-lm==0.32.2; sys_platform == "darwin"
+mlx-metal==0.33.0; sys_platform == "darwin"

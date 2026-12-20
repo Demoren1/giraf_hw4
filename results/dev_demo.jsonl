@@ -1,0 +1,300 @@
+{"id": "d_0001", "text": "Eaten = 120\nRemaining = 400 - 120 = 280\nNeeded = 280 * 0.9 = 252\nDifference = 280 - 252 = 28\n#### 28", "answer": "28"}
+{"id": "d_0002", "text": "Mary's mother bought 2 pounds of chicken. Since Mary and her two friends agreed to pay evenly, each person pays 1/3 of the total cost.\nTotal cost = $16.\nCost per person = $16 / 3.\n#### 5.333333333333333", "answer": "5.333333333333333"}
+{"id": "d_0003", "text": "Dale's cost = 2 * 1 + 2 * 3 = 2 + 6 = 8\nAndrew's cost = 1 * 1 + 2 * 3 = 1 + 6 = 7\nTotal cost = 8 + 7 = 15\n#### 15", "answer": "15"}
+{"id": "d_0004", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0005", "text": "Bill gets paid $20 per hour for the first 40 hours, totaling $800. For the remaining 10 hours, he gets paid double the rate, which is $40 per hour, totaling $400. Total paid = $800 + $400 = $1200. #### 1200", "answer": "1200"}
+{"id": "d_0006", "text": "Tim has 30 less apples than Martha.\nMartha has 68 apples.\nSo, Tim has 68 - 30 = 38 apples.\nHarry has half as many apples as Tim.\nHarry has 38 / 2 = 19 apples.\n#### 19", "answer": "19"}
+{"id": "d_0007", "text": "Jina has 5 teddies.\nShe has 3 times more bunnies than teddies, so 5 * 3 = 15 bunnies.\nShe has 1 teddy + 15 bunnies = 16 mascots.\nShe receives 2 additional teddies for every bunny, so 15 * 2 = 30 new teddies.\nTotal = 16 + 30 = 46.\n#### 46", "answer": "46"}
+{"id": "d_0008", "text": "Eaten = 20 + 15 = 35\nRemaining = 80 - 35 = 45\n#### 45", "answer": "45"}
+{"id": "d_0009", "text": "Eaten = 2 * 4 + 2 * 2 = 8 + 4 = 12\nRemaining = 50 - 12 = 38\n#### 38", "answer": "38"}
+{"id": "d_0010", "text": "Earnings = 28 * 4 = 112\nHours = 70 / 28 = 2.5\n#### 2.5", "answer": "2.5"}
+{"id": "d_0011", "text": "Elijah drank 8.5 pints.\nEmilio drank 9.5 pints.\nTotal pints = 8.5 + 9.5 = 18 pints.\nSince 1 pint = 8 cups, total cups = 18 * 8 = 144 cups.\n#### 144", "answer": "144"}
+{"id": "d_0012", "text": "Eaten = 1 + 2 + 4 + 8 + 16 + 32 + 64 = 127\n#### 127", "answer": "127"}
+{"id": "d_0013", "text": "Eaten = 60% of 20 = 0.6 * 20 = 12\nRemaining = 20 - 12 = 8\nLose half of remaining = 8 / 2 = 4\nStart with = 4 + 12 = 16\n#### 16", "answer": "16"}
+{"id": "d_0014", "text": "Jaco has $100 total budget. He needs to buy gifts for 8 friends ($9 each) and 2 family members ($9 each).\nTotal cost for friends = 8 * 9 = 72.\nTotal cost for family = 2 * 9 = 18.\nTotal cost for all gifts = 72 + 18 = 90.\nBudget for each family member = 90 / 2 = 45.\n#### 45", "answer": "45"}
+{"id": "d_0015", "text": "Eaten = 20\nBorn = 30\nTotal new = 50\nCombined = 100 + 50 = 150\n#### 150", "answer": "150"}
+{"id": "d_0016", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0017", "text": "Yvonne wrote 400 words.\nJanna wrote 400 + 150 = 550 words.\nTotal words written = 400 + 550 = 950 words.\nWords removed = 20.\nWords added = 20 * 2 = 40.\nTotal words after editing = 950 + 40 = 990 words.\nWords needed = 1000.\nWords to add = 1000 - 990 = 10.\n#### 10", "answer": "10"}
+{"id": "d_0018", "text": "Eaten = 96 * 2 = 192\nLeft = 192 - 192 = 0\n#### 0", "answer": "0"}
+{"id": "d_0019", "text": "Ivy drinks 2.5 liters per day for 4 days.\nTotal consumption = 2.5 * 4 = 10 liters.\nEach bottle is 2 liters.\nNumber of bottles = 10 / 2 = 5.\n#### 5", "answer": "5"}
+{"id": "d_0020", "text": "Eaten = 80 - 40 = 40\nLeft = 40 - 20 = 20\n#### 20", "answer": "20"}
+{"id": "d_0021", "text": "A dog has 4 legs.\nA chicken has 2 legs.\nTotal legs = (2 dogs * 4 legs) + (1 chicken * 2 legs) = 8 + 2 = 10.\n#### 10", "answer": "10"}
+{"id": "d_0022", "text": "Eaten = 10 * 2 = 20\nLeft = 10 - 20 = -10\n#### -10", "answer": "-10"}
+{"id": "d_0023", "text": "Ben has 56 marbles.\nLeo has 20 more marbles than Ben, so Leo has 56 + 20 = 76 marbles.\nTotal marbles in the jar = Ben's marbles + Leo's marbles = 56 + 76 = 132.\n#### 132", "answer": "132"}
+{"id": "d_0024", "text": "Susie starts with $200. She puts 20% more money, which is 0.20 * 200 = $40.\nTotal money = 200 + 40 = $240.\n#### 240", "answer": "240"}
+{"id": "d_0025", "text": "Earnings = 25 * 12 = 300\nRemaining = 300 - 400 = -100\n#### -100", "answer": "-100"}
+{"id": "d_0026", "text": "Earnings = 10 + 14 + 18 + 22 + 26 + 30 = 120\n#### 120", "answer": "120"}
+{"id": "d_0027", "text": "Carter scores: 4\nShelly scores: 4 / 2 = 2\nJudah scores: 3 - (2 * 4) = 3 - 8 = -5 (impossible, so we must re-read the \"three less than twice\" part. Usually, \"X is Y less than Z\" means Z - X. \"Y is Z less than X\" means X - Y. Let's assume the standard interpretation: Judah scores 3 less than twice Shelby's score. So Judah = 2 * Shelby - 3.\nLet's re-calculate with this logic:\nCarter: 4\nShelly: 2\nJudah: 2 * 2 - 3 = 4 - 3 = 1\nTotal goals per game = 4 + 2 + 1 = 7\n#### 7", "answer": "7"}
+{"id": "d_0028", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0029", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0030", "text": "Eaten = 100 * 5 = 500\nTotal used = 600\nHard candies eaten = 600 - 500 = 100\nHard candies per day = 5\nHard candies per candy = 100 / 5 = 20\n#### 20", "answer": "20"}
+{"id": "d_0031", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0032", "text": "Let $H$ be the number of homework points.\nLet $Q$ be the number of quiz points.\nLet $T$ be the number of test points.\n\nWe are given:\n1.  Total points = 265\n2.  $T = 4Q$\n3.  $Q = H + 5$\n4.  $T = 4Q$\n\nSubstitute $Q$ from the third equation into the second equation:\n$T = 4(H + 5)$\n\nNow substitute this expression for $T$ into the total points equation:\n$H + 5 + 4(H + 5) = 265$\n\nSimplify the equation:\n$H + 5 + 4H + 20 = 265$\n$5H + 25 = 265$\n$5H = 240$\n$H = 48$\n\n#### 48", "answer": "48"}
+{"id": "d_0033", "text": "Darla has 6 books.\nKatie has half of Darla's books: 6 / 2 = 3 books.\nTogether, Darla and Katie have 6 + 3 = 9 books.\nGary has 5 times the combined books of Darla and Katie: 5 * 9 = 45 books.\nTotal books = Darla + Katie + Gary = 6 + 3 + 45 = 54.\n#### 54", "answer": "54"}
+{"id": "d_0034", "text": "Eaten = 340 * (1/10) = 34\nLeft = 340 - 34 = 306\n#### 306", "answer": "306"}
+{"id": "d_0035", "text": "James catches 3 kinds of fish.\nTrout: 200 pounds.\nSalmon: 50% more than trout = 200 * 1.5 = 300 pounds.\nTuna: Twice as much as trout = 200 * 2 = 400 pounds.\nTotal = 200 + 300 + 400 = 900 pounds.\n#### 900", "answer": "900"}
+{"id": "d_0036", "text": "To find the total cost, we first need to determine how many rolls of wrapping paper are required for each type of box.\n\n1.  **Calculate rolls for shirt boxes:**\n    Harold has 20 shirt boxes. Since each roll can wrap 5 shirt boxes, the number of rolls is $20 \\div 5 = 4$ rolls.\n\n2.  **Calculate rolls for XL boxes:**\n    Harold has 12 XL boxes. Since each roll can wrap 3 XL boxes, the number of rolls is $12 \\div 3 = 4$ rolls.\n\n3.  **Calculate total rolls:**\n    Total rolls = 4 (for shirt boxes) + 4 (for XL boxes) = 8 rolls.\n\n4.  **Calculate total cost:**\n    Each roll costs $4.00.\n    Total cost = 8 rolls * $4.00/roll = $32.00.\n\n#### 32", "answer": "32"}
+{"id": "d_0037", "text": "Total trees = 8\nFruits per tree = 200\nFraction picked = 2/5\nFruits remaining per tree = 200 - (2/5 * 200) = 200 - 80 = 120\nTotal remaining = 120 * 8 = 960\n#### 960", "answer": "960"}
+{"id": "d_0038", "text": "Let $x$ be the selling price per phone.\nThe initial investment is $3000.\nThe profit margin is one-third of the initial investment, so the profit is $\\frac{1}{3} \\times 3000 = 1000$.\nThe total revenue needed to cover the initial investment and the profit is $3000 + 1000 = 4000$.\nThe number of phones sold is 200.\nTherefore, the selling price per phone is $4000 / 200 = 20$.\n#### 20", "answer": "20"}
+{"id": "d_0039", "text": "Eaten = 100 / 6 = 16.66...\nFree = 16.66...\n#### 16", "answer": "16"}
+{"id": "d_0040", "text": "First half: 20 miles/week * 52 weeks = 1040 miles\nSecond half: 30 miles/week * 52 weeks = 1560 miles\nTotal = 1040 + 1560 = 2600 miles\n#### 2600", "answer": "2600"}
+{"id": "d_0041", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0042", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0043", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0044", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0045", "text": "Total pages = 14 * 200 = 2800\nPages in 1st month = 4 * 200 = 800\nPages in 2nd month = 800 / 2 = 400\nTotal pages to read = 2800 - 400 = 2400\n#### 2400", "answer": "2400"}
+{"id": "d_0046", "text": "198 / 9 = 22\n22 * 5 = 110\n#### 110", "answer": "110"}
+{"id": "d_0047", "text": "Anne = 80cm\nSister = Anne / 2 = 40cm\nBella = Anne * 3 = 240cm\nHeight difference = Bella - Sister = 240 - 40 = 200cm\n#### 200", "answer": "200"}
+{"id": "d_0048", "text": "Betsy has sewn 25% of the total squares.\nTotal squares = 16 + 16 = 32.\nSquares sewn = 32 * 0.25 = 8.\nSquares remaining = 32 - 8 = 24.\n#### 24", "answer": "24"}
+{"id": "d_0049", "text": "Eaten = 30 * 74% = 22.2\nLeft = 30 - 22.2 = 7.8\n#### 7.8", "answer": "7.8"}
+{"id": "d_0050", "text": "Machine A can put caps on 12 bottles in 1 minute.\nMachine B can put caps on 12 - 2 = 10 bottles in 1 minute.\nMachine C can put caps on 10 + 5 = 15 bottles in 1 minute.\nTotal capacity per minute = 12 + 10 + 15 = 37 bottles.\nTotal capacity in 10 minutes = 37 * 10 = 370 bottles.\n#### 370", "answer": "370"}
+{"id": "d_0051", "text": "Ned sells 25 left-handed mice per day.\nSince the store is open every day except Sunday, Thursday, and Friday, he works 5 days a week (Monday, Tuesday, Wednesday, Thursday, Friday).\nCost of normal mouse = $120.\nCost of left-handed mouse = $120 * 1.30 = $156.\nTotal cost per day = 25 * ($120 + $156) = 25 * $276 = $6,900.\nTotal cost for 5 days = 6,900 * 5 = $34,500.\n#### 34500", "answer": "34500"}
+{"id": "d_0052", "text": "Jenn has 5 jars, each holding 160 quarters.\nTotal quarters = 5 * 160 = 800.\nCost of bike = 180 dollars.\nQuarters = 1 dollar.\nMoney left = 800 - 180 = 620.\n#### 620", "answer": "620"}
+{"id": "d_0053", "text": "Isabella is twice as old as Antonio.\nLet Antonio's age be $x$ months.\nThen Isabella's age is $2x$ months.\nIn 18 months, Isabella will be $2x + 18$ months old.\nWe know Isabella is 10 years old, which is $10 \\times 12 = 120$ months.\nSo, $2x + 18 = 120$.\n$2x = 102$.\n$x = 51$.\n#### 51", "answer": "51"}
+{"id": "d_0054", "text": "Eaten = 18 + (3 * 25) = 18 + 75 = 93\nLeft = 93 - 25 = 68\n#### 68", "answer": "68"}
+{"id": "d_0055", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0056", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0057", "text": "Eaten = 3 * 12 = 36\nRemaining = 36 + 12 = 48\n#### 48", "answer": "48"}
+{"id": "d_0058", "text": "Harvey runs 8 miles more than Sam.\nTotal miles = Sam's miles + Harvey's miles\nTotal miles = 12 + 8 = 20\n#### 20", "answer": "20"}
+{"id": "d_0059", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0060", "text": "Diane will be 25 years old in 25 - 4 = 21 years.\n#### 21", "answer": "21"}
+{"id": "d_0061", "text": "Monday: 12 situps\nTuesday: 19 situps\nTotal done: 12 + 19 = 31 situps\nGoal: 30 situps\nDifference: 31 - 30 = 1 extra situp needed\n#### 1", "answer": "1"}
+{"id": "d_0062", "text": "Earnings = 40 * 2 = 80\n#### 80", "answer": "80"}
+{"id": "d_0063", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0064", "text": "Eaten = 19\nRemaining = 127 - 19 = 108\nGiven to friend = 108 / 2 = 54\nLeft = 108 - 54 = 54\n#### 54", "answer": "54"}
+{"id": "d_0065", "text": "Bill starts with 16 gallons of milk.\nHe turns 1/4 into sour cream: 16 * (1/4) = 4 gallons.\nHe turns 1/4 into butter: 16 * (1/4) = 4 gallons.\nHe keeps the rest as whole milk: 16 - 4 - 4 = 8 gallons.\nTotal money from whole milk: 8 * $3 = $24.\nTotal money from sour cream: 4 * $6 = $24.\nTotal money from butter: 4 * $5 = $20.\nTotal money made: $24 + $24 + $20 = $68.\n#### 68", "answer": "68"}
+{"id": "d_0066", "text": "Blue = 6\nYellow = Blue / 2 = 6 / 2 = 3\nBlack = Total - Blue - Yellow = 19 - 6 - 3 = 10\n#### 10", "answer": "10"}
+{"id": "d_0067", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0068", "text": "Eaten = 18\nRemaining = 24\nRevenue = 24 * 3.50 = 84\n#### 84", "answer": "84"}
+{"id": "d_0069", "text": "Lillian has 3 cups of sugar + 2 bags * 6 cups/bag = 15 cups total.\nShe needs 1 cup per 12 cupcakes.\nTotal cupcakes needed = 15 / 1 = 15.\nShe can bake 15 cupcakes.\n15 cupcakes = 1 dozen.\n#### 1", "answer": "1"}
+{"id": "d_0070", "text": "Eaten = 1000 / 2 = 500\nRemaining = 500\nLeft = 500 / 2 = 250\n#### 250", "answer": "250"}
+{"id": "d_0071", "text": "Mary has 4 times as many towels as Frances.\nLet $F$ be the number of towels Frances has.\nThen Mary has $4F$ towels.\nTotal towels = Frances + Mary = $F + 4F = 5F$.\nWe know the total weight is 60 pounds.\nSo, $5F = 60$.\n$F = 12$ towels.\nMary has $4 \\times 12 = 48$ towels.\nFrances has 12 towels.\nThe question asks for the weight of Frances's towels in ounces.\nFirst, convert pounds to ounces: $60 \\text{ lbs} \\times 16 \\text{ oz/lb} = 960 \\text{ oz}$.\nThen, divide by the number of towels: $960 / 12 = 80$ ounces.\n#### 80", "answer": "80"}
+{"id": "d_0072", "text": "Eaten = 8 * 2 = 16\nRemaining = 2 - 16 = -14\n#### -14", "answer": "-14"}
+{"id": "d_0073", "text": "Eaten = 36 kg\nLeft = 23 + 37 + 14 - 36 = 88 - 36 = 52\n#### 52", "answer": "52"}
+{"id": "d_0074", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0075", "text": "Ivory has 8 + 4 = 12 riddles.\nTaso has twice as many as Ivory, so Taso has 12 * 2 = 24 riddles.\n#### 24", "answer": "24"}
+{"id": "d_0076", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0077", "text": "Eaten = 6 + 2 = 8\nTotal = 40\nDays = 40 / 8 = 5\n#### 5", "answer": "5"}
+{"id": "d_0078", "text": "Eaten = 1 + 1 + 1 = 3\nTotal = 14 + 9 + 6 = 31\nLeft = 31 - 3 = 28\n#### 28", "answer": "28"}
+{"id": "d_0079", "text": "Eaten = 3 + 4 + 3 = 10\nTotal needed = 10 + 3 = 13\n#### 13", "answer": "13"}
+{"id": "d_0080", "text": "Juan takes 4 hours to move from office to lunch.\nSince the time to grab lunch is half the time to read the book, the time to read the book is 4 + 4 = 8 hours.\nThe total time to read the book is 8 hours.\nThe book has 4000 pages.\nPages read in 8 hours = 4000 / 8 = 500.\n#### 500", "answer": "500"}
+{"id": "d_0081", "text": "Eaten = 12 / 2 = 6\nRemaining = 6\n#### 6", "answer": "6"}
+{"id": "d_0082", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0083", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0084", "text": "Odds = (Probability of knowing Excel) / (Probability of being willing to work nights)\nOdds = 0.20 / 0.70\nOdds = 2/7\n#### 2/7", "answer": "2"}
+{"id": "d_0085", "text": "Abe = 4\nBeth = 4 * 1.5 = 6\nCeCe = 4 * 2 = 8\nDuke = 4 / 2 = 2\nTotal = 4 + 6 + 8 + 2 = 20\n#### 20", "answer": "20"}
+{"id": "d_0086", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0087", "text": "Earnings = 15 * Hours\nTotal needed = 1200 + 400 + 200 + 60 + 200 = 2060\nHours = 2060 / 15 = 137.33\n#### 137", "answer": "137"}
+{"id": "d_0088", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0089", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0090", "text": "Total ink needed = 5 classes * 2 whiteboards/class * 20ml/whiteboard = 200 ml\nTotal cost = 200 ml * $0.50/ml = $100\n#### 100", "answer": "100"}
+{"id": "d_0091", "text": "Ricky starts with 40 roses.\nStolen by sister: 4\nRemaining: 40 - 4 = 36\nNumber of people: 9\nRoses per person: 36 / 9 = 4\n#### 4", "answer": "4"}
+{"id": "d_0092", "text": "Eaten = 2/5 * 30 = 12\nRemaining = 30 - 12 = 18\nNewborns = 2 * 3 = 6\nTotal = 18 + 6 = 24\n#### 24", "answer": "24"}
+{"id": "d_0093", "text": "Toby's share = 343 / 7 = 49\nRemaining = 343 - 49 = 294\n#### 294", "answer": "294"}
+{"id": "d_0094", "text": "Pole length = 20 * (1 - 0.30) = 20 * 0.70 = 14\n#### 14", "answer": "14"}
+{"id": "d_0095", "text": "Eaten = 30% of 400 = 120\nRemaining = 400 - 120 = 280\nEaten = 70% of 280 = 196\nRemaining = 280 - 196 = 84\n#### 84", "answer": "84"}
+{"id": "d_0096", "text": "Salary = 500\nRate = 6%\nNew Salary = 500 * (1 + 0.06) = 500 * 1.06 = 530\n#### 530", "answer": "530"}
+{"id": "d_0097", "text": "Layer 1: 1 block\nLayer 2: 3 blocks\nLayer 3: 9 blocks\nLayer 4: 27 blocks\n#### 36", "answer": "36"}
+{"id": "d_0098", "text": "Susie's chickens: 11 Rhode Island Reds + 6 Golden Comets = 17\nBritney's chickens: 2 * 11 + 0.5 * 6 = 22 + 3 = 25\nDifference: 25 - 17 = 8\n#### 8", "answer": "8"}
+{"id": "d_0099", "text": "Riley's score = 35 - 3 = 32\nOfelia's score = 32 + 5 = 37\nTotal incorrect answers = 35 - 32 - 37 = -10 (Impossible, so there is a misunderstanding of the question).\n\nLet's re-read carefully: \"Riley got 3 mistakes while Ofelia got 5 more than half the score of Riley.\"\nUsually, \"mistakes\" means incorrect answers.\nIf Riley got 3 mistakes, Riley's score is 32.\nIf Ofelia got 5 more than half Riley's score, Ofelia's score is 37.\nTotal incorrect = 35 - 32 - 37 = -10. This is impossible.\n\nPerhaps \"mistakes\" refers to the number of questions asked, and the score is the number of correct answers?\nIf Riley got 3 correct answers, Riley's score is 3.\nThen Ofelia got 5 more than half Riley's score. Half of 3 is 1.5. 1.5 + 5 = 6.5.\nThis doesn't work with integers.\n\nLet's try the other", "answer": null}
+{"id": "d_0100", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0101", "text": "Let $w$ be the amount of water Carla drank.\nLet $s$ be the amount of soda she drank.\nWe are given that $s = 3w - 6$.\nWe are also given that the total amount of liquid is 54 ounces.\nSo, $w + s = 54$.\nSubstitute the expression for $s$ into the total equation:\n$w + (3w - 6) = 54$\n$4w - 6 = 54$\n$4w = 60$\n$w = 15$\n#### 15", "answer": "15"}
+{"id": "d_0102", "text": "Pumpkin pies = 4 * $5 = $20\nCustard pies = 5 * $6 = $30\nTotal = $20 + $30 = $50\n#### 50", "answer": "50"}
+{"id": "d_0103", "text": "Barry has 10 dimes.\nDan has half of that amount: 10 / 2 = 5 dimes.\nDan finds 2 more dimes on his way home.\nTotal dimes for Dan = 5 + 2 = 7.\n#### 7", "answer": "7"}
+{"id": "d_0104", "text": "John's car gets 30 mpg.\nDistance per way = 20 miles.\nDistance per week = 20 + 40 = 60 miles.\nTotal miles per week = 60 miles.\nMiles per gallon = 30 mpg.\nGallons used = 60 miles / 30 mpg = 2 gallons.\n#### 2", "answer": "2"}
+{"id": "d_0105", "text": "Nancy's time = 10 minutes\nCasey's time = 10 - 3 = 7 minutes\nMorgan's time = 3 * Casey's time = 3 * 7 = 21 minutes\n#### 21", "answer": "21"}
+{"id": "d_0106", "text": "Earnings = (20 tulips * $0.50) + (0.5 * 20 tulips * $0.50) + (30 daffodils * $0.50) + (3 * 30 daffodils * $0.50)\nEarnings = $10 + $5 + $15 + $45\nEarnings = $75\n#### 75", "answer": "75"}
+{"id": "d_0107", "text": "Eaten = 400 + 400 = 800\nRemaining = 800 - 600 = 200\n#### 200", "answer": "200"}
+{"id": "d_0108", "text": "Tent = 180\nKept = 180 - (75/100 * 180)\nKept = 180 - 135\nKept = 45\n#### 45", "answer": "45"}
+{"id": "d_0109", "text": "Ethan's time = 12 days\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's time = 12\nEthan's", "answer": null}
+{"id": "d_0110", "text": "Eaten = 4 * 60 = 240\nTotal = 240 + 60 = 300\n#### 300", "answer": "300"}
+{"id": "d_0111", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0112", "text": "Size 2 = 2\nSize 3 = 2 * 3 = 6\nSize 4 = 6 * 2 - 4 = 12 - 4 = 8\n#### 8", "answer": "8"}
+{"id": "d_0113", "text": "Monthly cost = 12\nDown payment = 50\nTotal cost = 12 * 3 + 50 = 36 + 50 = 86\n#### 86", "answer": "86"}
+{"id": "d_0114", "text": "Juvy plants parsley in the first 3 rows and rosemary in the last 2 rows.\nTotal rows = 20.\nRows with parsley = 3.\nRows with rosemary = 2.\nRows with chives = 20 - 3 - 2 = 15.\n#### 15", "answer": "15"}
+{"id": "d_0115", "text": "Andy's initial weight was 156 pounds.\nAfter growing 3 inches and gaining 36 pounds, his new weight is 156 + 36 = 192 pounds.\nIn 3 months, he lost an eighth of his weight every month.\nTotal weight lost = 3 months * (1/8) = 3/8 pounds.\nWeight remaining = 192 - (3/8) = 192 - 0.375 = 191.625 pounds.\nWeight lost from beginning = 156 - 191.625 = -35.625 pounds.\nThe question asks \"How much less does Andy weigh now than at the beginning\", which implies a positive difference in weight loss.\nWeight lost = 35.625 pounds.\n#### 35.625", "answer": "35.625"}
+{"id": "d_0116", "text": "Julian = 20 - 2 = 18\nFrederick = 2 * 20 = 40\nKyle = 40 + 5 = 45\n#### 45", "answer": "45"}
+{"id": "d_0117", "text": "Cape May = 2 * 12 + 8 = 24 + 8 = 32\n#### 32", "answer": "32"}
+{"id": "d_0118", "text": "Eaten = 40% * 200 = 80\nRemaining = 200 - 80 = 120\nPrince bought half of the 120 remaining: 120 / 2 = 60\nPrince spent: 60 * $10 = $600\n#### 600", "answer": "600"}
+{"id": "d_0119", "text": "Earnings = 65,000\nRent = 20,000\nGroceries = 5,000\nGas = 8,000\nTotal Spent = 20,000 + 5,000 + 8,000 = 33,000\nRemaining = 65,000 - 33,000 = 32,000\nRequired = 42,000\nDifference = 42,000 - 32,000 = 10,000\n#### 10,000", "answer": "10000"}
+{"id": "d_0120", "text": "Trey has 5 * 12 = 60 turtles.\nKris has 12 / 4 = 3 turtles.\nTotal = 60 + 3 = 63.\n#### 63", "answer": "63"}
+{"id": "d_0121", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0122", "text": "E.g., 25 + x = 2 * (6 + x)\n25 + x = 12 + 2x\nx = 13\n#### 13", "answer": "13"}
+{"id": "d_0123", "text": "Eaten = 12 - (12 * 2/3) = 12 - 8 = 4\nMiles = 10\n#### 4", "answer": "4"}
+{"id": "d_0124", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0125", "text": "Eaten = 2500 + 1000 = 3500\nBurned = 3000\nDeficit = 3500 - 3000 = 500\n#### 500", "answer": "500"}
+{"id": "d_0126", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0127", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0128", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0129", "text": "Chenny has 10 candies. She needs to buy 4 more, so she has 14 candies in total. Each friend receives 2 candies, so the number of friends is 14 / 2 = 7.\n#### 7", "answer": "7"}
+{"id": "d_0130", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0131", "text": "Eaten = 1000 + 200 = 1200\nRemaining = 1000 - 1200 = -200\n#### -200", "answer": "-200"}
+{"id": "d_0132", "text": "Eaten = 18\nRemaining = 65 - 18 = 47\nBought = 50\nTotal = 47 + 50 = 97\n#### 97", "answer": "97"}
+{"id": "d_0133", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0134", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0135", "text": "Eaten per day = 1.5 + (5 * 0.5) = 1.5 + 2.5 = 4\nTotal food needed = 4 * 6 = 24\n#### 24", "answer": "24"}
+{"id": "d_0136", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0137", "text": "Total honey produced = 5 hives * 20 liters/hive = 100 liters\nCapacity per jar = 0.5 liters\nNumber of jars needed = 100 / 0.5 = 200\n#### 200", "answer": "200"}
+{"id": "d_0138", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0139", "text": "Bran's monthly salary is $15.\nMonthly tuition cost = $90.\nScholarship covers 30% of tuition.\nRemaining tuition cost = $90 - ($90 * 0.30) = $90 - $27 = $63.\nTime needed = 3 months.\nTotal remaining cost = $63 * 3 = $189.\n#### 189", "answer": "189"}
+{"id": "d_0140", "text": "Time = Distance / Speed = 1500 / 75 = 20\n#### 20", "answer": "20"}
+{"id": "d_0141", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0142", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0143", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0144", "text": "Monday = 30 minutes\nTuesday = 30 minutes\nWednesday = 30 minutes\nThursday = 30 minutes\nFriday = 30 minutes\nSaturday = 30 * 3 = 90 minutes\nTotal hours = 30 + 30 + 30 + 30 + 30 + 90 = 240 hours\n#### 240", "answer": "240"}
+{"id": "d_0145", "text": "Eaten = 5 * 3 = 15\nLeft = 37 - 15 = 22\n#### 22", "answer": "22"}
+{"id": "d_0146", "text": "Mark walks 3 miles, Chris walks 3 miles.\nMark's speed = Chris's speed.\nMark's time = Chris's time.\nMark's distance = Chris's distance.\nMark's time = 3 miles / 3 mph = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark's distance = 3 miles.\nMark's time = 1 hour.\nMark", "answer": null}
+{"id": "d_0147", "text": "Total cost = $32\nNumber of pans = 2\nPieces per pan = 8\nTotal pieces = 2 * 8 = 16\nCost per piece = $32 / 16 = $2\n#### 2", "answer": "2"}
+{"id": "d_0148", "text": "Eaten = 220 * 0.20 = 44\nChocolate = 220 - 44 = 176\n#### 176", "answer": "176"}
+{"id": "d_0149", "text": "Eaten = 10 * 20 = 20\nRemaining = 60 - 20 = 40\nDays = 40 / 10 = 4\n#### 4", "answer": "4"}
+{"id": "d_0150", "text": "To find the number of tiles needed, first calculate the total area of the kitchen floor in square inches.\nArea = length * width = 48 * 72 = 3,456 square inches.\nNext, divide the total area by the area of one tile to find the number of tiles required.\nNumber of tiles = 3,456 / 6 = 576.\n#### 576", "answer": "576"}
+{"id": "d_0151", "text": "Paolo has 14 coconuts.\nDante has 14 * 3 = 42 coconuts.\nDante sold 10, so he has 42 - 10 = 32 coconuts left.\n#### 32", "answer": "32"}
+{"id": "d_0152", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0153", "text": "John takes a shower every other day, so he takes it for 4 weeks.\nTotal days = 4 weeks * 2 days/week = 8 days.\nShower duration = 10 minutes.\nWater per minute = 2 gallons.\nTotal water = 8 days * 10 minutes/day * 2 gallons/min = 160 gallons.\n#### 160", "answer": "160"}
+{"id": "d_0154", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0155", "text": "Cheryl has 3 times as many colored pencils as Cyrus.\nCyrus has $X$ pencils.\nCheryl has $3X$ pencils.\nMadeline has 63 pencils.\nMadeline has half of what Cheryl has.\nSo, Madeline has $\\frac{1}{2} \\times 3X = \\frac{3}{2}X$ pencils.\nTotal pencils = Cheryl + Cyrus + Madeline = $3X + X + \\frac{3}{2}X$.\nTotal = $4X + \\frac{3}{2}X = \\frac{11}{2}X$.\nWe know Madeline has 63 pencils, so $\\frac{11}{2}X = 63$.\n$11X = 126$.\n$X = \\frac{126}{11}$.\nCheryl has $3 \\times \\frac{126}{11} = \\frac{378}{11}$.\nCyrus has $\\frac{126}{11}$.\nMadeline has 63.\nTotal = $\\frac{378}{11} + \\frac", "answer": null}
+{"id": "d_0156", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0157", "text": "To double the number of individual items, Jonas needs to double the total count of each item type.\n\n1.  **Socks**: He has 20 pairs. To double the pairs, he needs 20 * 2 = 40 pairs.\n2.  **Shoes**: He has 5 pairs. To double the pairs, he needs 5 * 2 = 10 pairs.\n3.  **Pants**: He has 10 pairs. To double the pairs, he needs 10 * 2 = 20 pairs.\n4.  **T-shirts**: He has 10 t-shirts. To double the t-shirts, he needs 10 * 2 = 20 t-shirts.\n\nTotal pairs needed = 40 + 10 + 20 + 20 = 90 pairs.\n\n#### 90", "answer": "90"}
+{"id": "d_0158", "text": "Let $w$ be the width of the sandbox.\nThe length is twice the width, so the length is $2w$.\nThe perimeter of a rectangle is given by $2 \\times (\\text{length} + \\text{width})$.\nSubstituting the given values:\n$30 = 2 \\times (2w + w)$\n$30 = 2 \\times (3w)$\n$30 = 6w$\nDivide both sides by 6:\n$w = 5$\n#### 5", "answer": "5"}
+{"id": "d_0159", "text": "Mike needs to pay the full price of the car plus the interest on the loan amount.\nTotal Cost = Price + (Loan Amount * Interest Rate)\nTotal Cost = $35,000 + ($20,000 * 0.15)\nTotal Cost = $35,000 + $3,000\nTotal Cost = $38,000\n#### 38000", "answer": "38000"}
+{"id": "d_0160", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0161", "text": "Elyse gave half of 100 = 50 to Rick.\nRick gave half of 50 = 25 to Shane.\nShane had 25 + 11 = 36 pieces left.\n#### 36", "answer": "36"}
+{"id": "d_0162", "text": "Jericho has $60 / 2 = 30$.\nHe owes Annika $14 + 14/2 = 14 + 7 = 21$.\nHe owes Manny $14/2 = 7$.\nTotal debt = $21 + 7 = 28$.\nLeft with = $30 - 28 = 2$.\n#### 2", "answer": "2"}
+{"id": "d_0163", "text": "Eaten = 2 * 100 = 200\nRemaining = 1000 - 200 = 800\n#### 800", "answer": "800"}
+{"id": "d_0164", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0165", "text": "First, calculate the total number of caps made in the first three weeks:\n320 + 400 + 300 = 1020\n\nNext, find the average number of caps per week:\n1020 / 3 = 340\n\nFinally, calculate the total caps for the fourth week:\n340 * 1 = 340\n\n#### 340", "answer": "340"}
+{"id": "d_0166", "text": "Eaten = 3 * 5 = 15\nTotal = 15 + 14 = 29\n#### 29", "answer": "29"}
+{"id": "d_0167", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0168", "text": "Judy uses 10 pencils per day for 5 days, so she uses 50 pencils total.\nCost per pencil = $4.\nTotal cost = 50 * 4 = 200.\n#### 200", "answer": "200"}
+{"id": "d_0169", "text": "Sofa = $1,250\nArmchairs = 2 * $425 = $850\nTotal = $2,430\nCoffee Table = Total - (Sofa + 2 Armchairs)\nCoffee Table = $2,430 - ($1,250 + $850)\nCoffee Table = $2,430 - $2,100\nCoffee Table = $330\n#### 330", "answer": "330"}
+{"id": "d_0170", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0171", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0172", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0173", "text": "Nina sold 5 necklaces at $25.00 each, 10 bracelets at $15.00 each, and 20 earrings at $10.00 each.\nTotal from sales = (5 * 25) + (10 * 15) + (20 * 10) = 125 + 150 + 200 = 475.\nTotal for the ensemble = 45.00.\nTotal money made = 475 + 45 = 520.\n#### 520", "answer": "520"}
+{"id": "d_0174", "text": "Eaten = 3\nRemaining = 10 * 2 - 1 = 19\n#### 19", "answer": "19"}
+{"id": "d_0175", "text": "Savings = 500\nCost per sweater = 30\nCost per scarf = 20\nNumber of sweaters = 6\nNumber of scarves = 6\n\nTotal cost = (6 * 30) + (6 * 20) = 180 + 120 = 300\nRemaining = 500 - 300 = 200\n#### 200", "answer": "200"}
+{"id": "d_0176", "text": "Sid starts with $48.\nHe spends $8 on snacks.\nRemaining money = $48 - $8 = $40.\nHe has $4 more than half of his original money left.\nHalf of $48 is $24.\n$4 more than $24 is $28.\nEquation: $48 - $8 = $28.\n#### 28", "answer": "28"}
+{"id": "d_0177", "text": "Monday, Wednesday, and Friday are 3 days.\nTotal pages read = 100 * 3 = 300 pages.\nTotal pages in book = 2100 pages.\nWeeks needed = 2100 / 300 = 7.\n#### 7", "answer": "7"}
+{"id": "d_0178", "text": "John buys 500 newspapers.\nSelling price per newspaper = $2.\nTotal cost to buy = 500 * $2 = $1000.\nSelling price of 80% = 0.8 * $2 = $1.60.\nProfit per newspaper = Selling price - Cost = $1.60 - $1000 = -$983.40.\nTotal profit = 500 * -$983.40 = -$491,700.\n#### -491700", "answer": "-491700"}
+{"id": "d_0179", "text": "Total buns = 30 packages * 8 buns/package = 240 buns\nTotal students = 4 classes * 30 students/class = 120 students\nBuns per student = 240 / 120 = 2\n#### 2", "answer": "2"}
+{"id": "d_0180", "text": "Cost of wallet = $22\nCost of purse = $3 - 4 * $22 = $3 - $88 = -$85\nCombined cost = $22 + (-$85) = -$63\n#### -63", "answer": "-63"}
+{"id": "d_0181", "text": "Cori will be 3 + 5 = 8 years old.\nLet $x$ be Cori's aunt's age today.\nIn 5 years, Cori's aunt will be $x + 5$.\nThe equation is: $8 = \\frac{1}{3}(x + 5)$.\nMultiply both sides by 3: $24 = x + 5$.\nSubtract 5 from both sides: $x = 19$.\n#### 19", "answer": "19"}
+{"id": "d_0182", "text": "Sales Professionals = 10\nCars per Salesperson = 10\nTotal Cars = 500\nMonths = Total Cars / Cars per Salesperson = 500 / 10 = 50\n#### 50", "answer": "50"}
+{"id": "d_0183", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0184", "text": "Total Cost = (3 * $20) + ($20 * 0.10)\nTotal Cost = $60 + $2\nTotal Cost = $62\n#### 62", "answer": "62"}
+{"id": "d_0185", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0186", "text": "Basil = 5\nOregano = 2 * 5 = 10\nTotal = 10 + 5 = 15\n#### 15", "answer": "15"}
+{"id": "d_0187", "text": "Eaten = 25 + 2 * 25 = 75\nLeft = 85 - 75 = 10\n#### 10", "answer": "10"}
+{"id": "d_0188", "text": "Earnings = 20 - 8 - 4 = 8\nLeft = 8\n#### 8", "answer": "8"}
+{"id": "d_0189", "text": "Kim answered 30 questions correctly.\n#### 30", "answer": "30"}
+{"id": "d_0190", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0191", "text": "Monday: 14\nTuesday: 14 / 2 = 7\nWednesday: 14 * 4 = 56\nTotal = 14 + 7 + 56 = 77\n#### 77", "answer": "77"}
+{"id": "d_0192", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0193", "text": "Eaten = 4 * 2 = 8\nRemaining = 9 + 15 + 14 - 8 = 30\n#### 30", "answer": "30"}
+{"id": "d_0194", "text": "Wombats = 9 claws\nRheas = 3 claws\nTotal claws = 9 + 3 = 12\n#### 12", "answer": "12"}
+{"id": "d_0195", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0196", "text": "Martin spends 2 hours waiting in traffic.\nTime spent waiting = 2 hours.\nTime spent trying to get off the freeway = 4 times that long = 4 * 2 = 8 hours.\nTotal time wasted = 2 + 8 = 10 hours.\n#### 10", "answer": "10"}
+{"id": "d_0197", "text": "Eaten = 12 + 19 + 8 - 4 = 37\nLeft = 37 + 16 = 53\n#### 53", "answer": "53"}
+{"id": "d_0198", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0199", "text": "Earnings = 100 * 1.10 = 110\nTotal = 110 + 110 = 220\n#### 220", "answer": "220"}
+{"id": "d_0200", "text": "O = 10\nO = 2 * O\nO = 20\n#### 20", "answer": "20"}
+{"id": "d_0201", "text": "Punks cards = 60 packs * 7 cards/pack = 420 cards\nPages needed = 420 cards / 10 cards/page = 42 pages\n#### 42", "answer": "42"}
+{"id": "d_0202", "text": "Total panels = 4 * 4 + 6 * 2 + 8 * 1 = 16 + 12 + 8 = 36\n#### 36", "answer": "36"}
+{"id": "d_0203", "text": "James can do a farmer's walk with 300 pounds per hand for 20 meters.\nEaten = 300 * 20 = 6000\nLeft = 6000 - 6000 = 0\n#### 0", "answer": "0"}
+{"id": "d_0204", "text": "Total episodes = 10 seasons * 20 episodes/season + 10 seasons * 25 episodes/season\nTotal episodes = 200 + 250\nTotal episodes = 450\n#### 450", "answer": "450"}
+{"id": "d_0205", "text": "Earnings = $250 * 100 = 25,000\nTotal Gems = 25,000 + (25,000 * 0.20) = 25,000 + 5,000 = 30,000\n#### 30,000", "answer": "30000"}
+{"id": "d_0206", "text": "Average = (-14 + -8 + 1) / 3 = -21 / 3 = -7\n#### -7", "answer": "-7"}
+{"id": "d_0207", "text": "Eaten = 100 - 30 = 70\nRemaining pages = 10\nPages per photo = 70 / 10 = 7\n#### 7", "answer": "7"}
+{"id": "d_0208", "text": "John cuts his grass to 2 inches.\nMonthly growth = 0.5 inches.\nTime to reach 4 inches = 4 / 0.5 = 8 months.\nTotal cost for 8 months = $100.\nCost per month = $100 / 8 = $12.50.\nAnnual cost = $12.50 * 12 = $150.\n#### 150", "answer": "150"}
+{"id": "d_0209", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0210", "text": "Eaten = 1,200,000 * 13 = 15,600,000\n#### 15,600,000", "answer": "15600000"}
+{"id": "d_0211", "text": "1/2 cup = 125 ml\nTotal servings = 19 people * 2 servings/person = 38 servings\nTotal milk needed = 38 * 125 ml = 4750 ml\n1 L = 1000 ml\nNumber of cartons = 4750 / 1000 = 4.75\n#### 4", "answer": "4"}
+{"id": "d_0212", "text": "Puffy = Muffy + 5\nScruffy = Muffy + 3\nGiven Scruffy = 12, we can find Muffy:\n12 = Muffy + 3\nMuffy = 9\nPuffy = 9 + 5 = 14\nScale reading = Puffy + Muffy = 14 + 9 = 23\n#### 23", "answer": "23"}
+{"id": "d_0213", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0214", "text": "Eaten = 1/3 * 12 * 20 = 80\nRemaining = 120 - 80 = 40\n#### 40", "answer": "40"}
+{"id": "d_0215", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0216", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0217", "text": "Cally's total: 10 + 5 + 14 + 12 = 41\nDanny's total: 6 + 8 + 10 + 12 = 36\nTotal washed = 41 + 36 = 77\n#### 77", "answer": "77"}
+{"id": "d_0218", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0219", "text": "Dabbie bought 3 turkeys.\nFirst turkey: 6 kg\nSecond turkey: 9 kg\nThird turkey: 2 * 9 = 18 kg\nTotal weight = 6 + 9 + 18 = 33 kg\nCost per kg = $2\nTotal cost = 33 * 2 = 66\n#### 66", "answer": "66"}
+{"id": "d_0220", "text": "Mikaela bought 16 containers.\nShe painted 4 walls, so she used 4 containers.\nShe put tile on one wall, so she used 1 container.\nShe painted flowers on the ceiling, so she used 1 container.\nTotal used = 4 + 1 + 1 = 6 containers.\nLeft over = 16 - 6 = 10.\n#### 10", "answer": "10"}
+{"id": "d_0221", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0222", "text": "Eaten = 10 + 7 = 17\nTotal = 100\nLeft = 100 - 17 = 83\n#### 83", "answer": "83"}
+{"id": "d_0223", "text": "Riku has 25 * 85 = 2125 stickers.\n#### 2125", "answer": "2125"}
+{"id": "d_0224", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0225", "text": "Cost per bushel = $12\nPrice per apple = $0.40\nBushels per apple = 48\nNumber of apples sold = 100\n\nProfit per bushel = (Price per apple * Bushels per apple) - Cost per bushel\nProfit per bushel = ($0.40 * 48) - $12 = $19.20 - $12 = $7.20\n\nTotal profit = Profit per bushel * Number of bushels\nTotal profit = $7.20 * 100 = $720\n\n#### 720", "answer": "720"}
+{"id": "d_0226", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0227", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0228", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0229", "text": "Ladies on first floor = 100\nGirls on second floor = 100 * 3 = 300\nTotal ladies on two floors = 100 + 300 = 400\n#### 400", "answer": "400"}
+{"id": "d_0230", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0231", "text": "Eaten = 5/8 * 480 = 300\nLeft = 480 - 300 = 180\n#### 180", "answer": "180"}
+{"id": "d_0232", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0233", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0234", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0235", "text": "Eaten = 100 - (3 * 10) = 70\nRemaining = 70 - (70 / 2) = 35\nLeft = 35 - 16 = 19\n#### 19", "answer": "19"}
+{"id": "d_0236", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0237", "text": "Manolo makes 1 face-mask every 4 minutes, and 1 every 6 minutes.\nIn 4 hours (240 minutes), the total number of face-masks is the sum of the masks made in the first 4 hours and the remaining 200 minutes.\nFirst, calculate the masks in the first 4 hours:\n$4 \\text{ hours} \\times 4 \\text{ minutes/hour} = 16 \\text{ minutes}$.\nMasks made in first 4 hours = $16 / 4 = 4$.\nRemaining minutes = $240 - 16 = 224$ minutes.\nNext, calculate the masks in the remaining 224 minutes:\n$224 \\text{ minutes} / 6 \\text{ minutes/mask} = 37$ masks.\nTotal masks = $4 + 37 = 41$.\n#### 41", "answer": "41"}
+{"id": "d_0238", "text": "Kylie picked $x$ apples.\nKayla picked $4x + 10$ apples.\nTotal apples = $x + (4x + 10) = 340$.\n$5x + 10 = 340$.\n$5x = 330$.\n$x = 66$.\n#### 66", "answer": "66"}
+{"id": "d_0239", "text": "Eaten = 2/3 * 6 = 4\n#### 4", "answer": "4"}
+{"id": "d_0240", "text": "Madeline's score is 25.\n#### 25", "answer": "25"}
+{"id": "d_0241", "text": "Let $b$ be the number of boys and $g$ be the number of girls.\nThe ratio of boys to girls is 3:5, so $b = 3x$ and $g = 5x$ for some positive integer $x$.\nThe problem states there are 4 more girls than boys, so $g = b + 4$.\nSubstituting the expressions in terms of $x$:\n$5x = 3x + 4$\n$2x = 4$\n$x = 2$\nThe number of boys is $b = 3(2) = 6$.\nThe number of girls is $g = 5(2) = 10$.\nThe total number of students is $b + g = 6 + 10 = 16$.\n#### 16", "answer": "16"}
+{"id": "d_0242", "text": "$51 / 0.25 = 204\n#### 204", "answer": "204"}
+{"id": "d_0243", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0244", "text": "Eaten = 36 - 12 = 24\n#### 24", "answer": "24"}
+{"id": "d_0245", "text": "Eaten = 10 * 2 = 20\nRemaining = 20 * 1.5 = 30\nOriginal = 30 + 20 = 50\n#### 50", "answer": "50"}
+{"id": "d_0246", "text": "Eaten = 300 - 28*4 - 15*7 = 300 - 112 - 105 = 73\nDifference = 73 - 300 = -227\n#### -227", "answer": "-227"}
+{"id": "d_0247", "text": "Sylvie has 30 pounds of turtles. Since each turtle needs 1 ounce for every 1/2 pound, she needs 60 ounces total. Each jar provides 15 ounces, so she needs 4 jars (4 * 15 = 60). The cost is 4 jars * $2/jar = $8.\n#### 8", "answer": "8"}
+{"id": "d_0248", "text": "Doughnuts in a box = 2 * 12 = 24\nEaten = 8\nLeft = 24 - 8 = 16\n#### 16", "answer": "16"}
+{"id": "d_0249", "text": "Tim gets 6 hours of sleep on the first two days.\nHe gets 10 hours of sleep on the next two days.\nTotal sleep = 6 + 10 = 16 hours.\n#### 16", "answer": "16"}
+{"id": "d_0250", "text": "John's phone cost $2000 * 1.02 = $2040.\n#### 2040", "answer": "2040"}
+{"id": "d_0251", "text": "Chandler eats 23 apples per week, Lucy eats 19 apples per week.\nTotal apples eaten per week = 23 + 19 = 42.\nSince the farmer delivers once per month, we need to find the number of weeks in a month.\nAssuming a standard month has 4 weeks.\nTotal apples needed for a month = 42 * 4 = 168.\n#### 168", "answer": "168"}
+{"id": "d_0252", "text": "Cleo started with 30 marbles.\nOn Monday, she took 3/5 of the marbles: $30 \\times \\frac{3}{5} = 18$.\nRemaining marbles: $30 - 18 = 12$.\nOn the third day, she took 1/2 of the remaining marbles: $12 \\times \\frac{1}{2} = 6$.\n#### 6", "answer": "6"}
+{"id": "d_0253", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0254", "text": "Distance = Speed * Time\nDistance = 1.2 m/s * 30 min\nDistance = 36 m\n#### 36", "answer": "36"}
+{"id": "d_0255", "text": "Trevor drew 220 pages in total over 3 months. Since the comic releases once a month, there are 3 months. Let $x$ be the number of pages in the first issue.\nThe second issue is also $x$.\nThe third issue is $x + 4$.\nThe total number of pages is the sum of these three issues:\n$x + x + (x + 4) = 220$\n$3x + 4 = 220$\n$3x = 216$\n$x = 72$\nThe first issue had 72 pages.\n#### 72", "answer": "72"}
+{"id": "d_0256", "text": "Mark can buy the $220 lens, which costs $220.\nHe saves $300 - $220 = $80.\n#### 80", "answer": "80"}
+{"id": "d_0257", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0258", "text": "Eaten = 1 + 2 = 3\nTotal needed = 800\nSegments per millipede = 50\nMillipedes needed = 800 / 50 = 16\n#### 16", "answer": "16"}
+{"id": "d_0259", "text": "Eaten = 20 + 35 = 55\nTotal = 55 + 0.25 * Total\n55 + 0.25 * Total = 55 + 13.75 = 68.75\nTotal = 68.75 / 0.25 = 275\n#### 275", "answer": "275"}
+{"id": "d_0260", "text": "Tim and Donna will celebrate their 20th wedding anniversary in 2025.\nSince they started dating 3 years before they got married, they met 3 years before that.\n3 years before 2025 is 2022.\n#### 2022", "answer": "2022"}
+{"id": "d_0261", "text": "Lisa earned $60 / 2 = $30.\nTommy earned half of what Lisa earned, so Tommy earned $30 / 2 = $15.\nLisa earned $30 more than Tommy.\n#### 15", "answer": "15"}
+{"id": "d_0262", "text": "Eaten = 900\nJogged = 10 * 30 = 300\nNet = 900 - 300 = 600\n#### 600", "answer": "600"}
+{"id": "d_0263", "text": "Tuesday = 25\nWednesday = 25 * 3 = 75\nThursday = 75 / 5 = 15\nFriday = 15 - 10 = 5\nTotal = 25 + 75 + 15 + 5 = 120\n#### 120", "answer": "120"}
+{"id": "d_0264", "text": "Let $B$ be Betty's age.\nTwice Betty's age is $2B$.\nDoug's age is 40.\nThe sum of their ages is $2B + 40 = 90$.\nSolving for $B$: $2B = 50 \\Rightarrow B = 25$.\nSo Betty is 25.\nBetty wants to buy 20 packs.\nThe cost of one pack is $2B = 2(25) = 50$.\nTotal cost for 20 packs is $20 \\times 50 = 1000$.\n#### 1000", "answer": "1000"}
+{"id": "d_0265", "text": "John used to buy 4 coffees a day for $2 each.\nCost per coffee = $2.\nTotal cost per day = 4 * 2 = $8.\nPrice increase = 50% of $2 = $1.\nNew price per coffee = $2 + $1 = $3.\nNumber of coffees per day = 4 / 2 = 2.\nNew total cost per day = 2 * 3 = $6.\nMoney saved per day = $8 - $6 = $2.\n#### 2", "answer": "2"}
+{"id": "d_0266", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0267", "text": "Eaten = 4 * 2 = 8\nTotal eaten = 8\nTotal people = 8\n#### 8", "answer": "8"}
+{"id": "d_0268", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0269", "text": "Clinton has twice as many shoes as belts.\nShoes = 2 * Belts.\nBelts = 5 + 2 = 7.\nShoes = 2 * 7 = 14.\n#### 14", "answer": "14"}
+{"id": "d_0270", "text": "Last year expenses: $1000 + $200 + $100 = $1300\nThis year expenses:\nRent: $1000 * 1.30 = $1300\nFood: $200 * 1.50 = $300\nInsurance: $100 * 3.00 = $300\nTotal this year: $1300 + $300 + $300 = $1900\nDifference: $1900 - $1300 = $600\n#### 600", "answer": "600"}
+{"id": "d_0271", "text": "Louie sells 400 vehicles total.\nHalf of the vehicles are Dodge: 400 / 2 = 200 Dodge.\nThe remaining vehicles are Hyundai: 400 - 200 = 200 Hyundai.\nThere are half as many Hyundai vehicles as Dodge: 200 / 2 = 100 Hyundai.\nThe remaining vehicles are Kia: 400 - 200 - 100 = 100 Kia.\n#### 100", "answer": "100"}
+{"id": "d_0272", "text": "M&M = 25\nRatio = 5:3\nTotal parts = 5 + 3 = 8\nStarbursts = 25 / 8 = 3.125\n#### 3.125", "answer": "3.125"}
+{"id": "d_0273", "text": "$9 + $20 + $2 = $31\n#### 31", "answer": "31"}
+{"id": "d_0274", "text": "Chiquita = 5 feet\nMr. Martinez = 5 + 2 = 7 feet\nCombined = 5 + 7 = 12\n#### 12", "answer": "12"}
+{"id": "d_0275", "text": "Eaten = 12000 + 16000 = 28000\nReturned = 1600\nTotal = 28000 - 1600 = 26400\n#### 26400", "answer": "26400"}
+{"id": "d_0276", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0277", "text": "Cost = 6000\nCost per bag = 6000 / 80 = 75\nNew cost = 75 * 3 = 225\n#### 225", "answer": "225"}
+{"id": "d_0278", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0279", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0280", "text": "Total cost without discount = 600 * 3 = 1800\nDiscount amount = 1800 * 0.05 = 90\nTotal cost with discount = 1800 - 90 = 1710\n#### 1710", "answer": "1710"}
+{"id": "d_0281", "text": "Barney's weight = 5 * 800 + 1500 = 4000 + 1500 = 5500\n#### 5500", "answer": "5500"}
+{"id": "d_0282", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0283", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0284", "text": "Females = 240 * 60/100 = 144\nJay's Family Females = 144 * 50/100 = 72\n#### 72", "answer": "72"}
+{"id": "d_0285", "text": "Kenneth bought 700 oz.\nNicholas bought 6 times Kenneth's amount: 6 * 700 = 4200 oz.\nDifference in weight: 4200 - 700 = 3500 oz.\nCost per oz: $40.\nTotal difference in cost: 3500 * 40 = 140,000.\n#### 140000", "answer": "140000"}
+{"id": "d_0286", "text": "Kevin's record is 64 wings in 8 minutes.\nTo find the rate, divide the total by the time: $64 \\div 8 = 8$ wings per minute.\nKevin eats 8 wings per minute.\nAlan wants to beat this, so he needs to eat at least 8 wings per minute.\n#### 8", "answer": "8"}
+{"id": "d_0287", "text": "Eaten = 8 * 2 + 8 * 2 + 3 * 2 + 5 * 2 = 16 + 16 + 6 + 10 = 48\nRemaining = 50 - 48 = 2\n#### 2", "answer": "2"}
+{"id": "d_0288", "text": "Lindsey saved $50 + $37 + $11 = $98\nLindsey had $98\nLindsey spent $87\nLeft = $98 - $87 = $11\n#### 11", "answer": "11"}
+{"id": "d_0289", "text": "Shawna has 7 acorns.\nSheila has 5 times Shawna's amount: 5 * 7 = 35 acorns.\nDanny has 3 fewer than Sheila: 35 - 3 = 32 acorns.\nAltogether, they have: 7 + 35 + 32 = 74 acorns.\n#### 74", "answer": "74"}
+{"id": "d_0290", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0291", "text": "Total books = (10 children * 7 books) + 8 books\nTotal books = 70 + 8\nTotal books = 78\n#### 78", "answer": "78"}
+{"id": "d_0292", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0293", "text": "Base coat = 2 minutes\nTwo color coats = 3 + 3 = 6 minutes\nClear top coat = 5 minutes\nTotal = 2 + 6 + 5 = 13\n#### 13", "answer": "13"}
+{"id": "d_0294", "text": "Total surfers = 20 + (20 * 2) = 20 + 40 = 60\n#### 60", "answer": "60"}
+{"id": "d_0295", "text": "Archibald won 12 out of 19 total games.\nPercentage = (12 / 19) * 100 ≈ 63.16%\n#### 63.16%", "answer": "63.16"}
+{"id": "d_0296", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0297", "text": "Eaten = 19 * 2 = 38\nLeft = 50 - 38 = 12\n#### 12", "answer": "12"}
+{"id": "d_0298", "text": "Last year = 960 / 1.20 = 800\n#### 800", "answer": "800"}
+{"id": "d_0299", "text": "Let the ages of Halima, Beckham, and Michelle be represented by $x$, $y$, and $z$ respectively.\nThe ratio of their ages is $4:3:7$.\nThe total number of parts in the ratio is $4 + 3 + 7 = 14$.\nThe age of each person is $\\frac{1}{14}$ of the total age.\nThe total age is given as 126.\nSo, the age of each person is $\\frac{126}{14} = 9$.\nHalima's age is 9.\nBeckham's age is $\\frac{3}{14} \\times 126 = 27$.\nThe age difference between Halima and Beckham is $9 - 27 = -18$.\n#### -18", "answer": "-18"}
+{"id": "d_0300", "text": "Susan earned $600.\nShe spent half of it on clothes: $600 / 2 = 300.\nShe spent half of what was left on books: $300 / 2 = 150.\nMoney left: $600 - $300 - $150 = $150.\n#### 150", "answer": "150"}

@@ -1,0 +1,9 @@
+{
+  "tasks": 128,
+  "engine": "mlx",
+  "batch_size": 12,
+  "group": 4,
+  "pairs": 74,
+  "generations": 512,
+  "minutes": 1.768702736099173
+}

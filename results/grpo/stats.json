@@ -1,0 +1,13 @@
+{
+  "name": "grpo",
+  "device": "mps",
+  "trainable_params": 5411328,
+  "train_minutes": 22.221383806250135,
+  "peak_memory_gb": 8.621476864,
+  "generations": 512,
+  "steps": 64,
+  "beta": 0.0,
+  "lr": 5e-06,
+  "group": 4,
+  "tasks": 128
+}

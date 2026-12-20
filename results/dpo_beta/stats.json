@@ -1,0 +1,13 @@
+{
+  "name": "dpo_beta",
+  "device": "mps",
+  "trainable_params": 5411328,
+  "train_minutes": 3.128575535416894,
+  "peak_memory_gb": 7.500441856,
+  "generations": 512,
+  "steps": 19,
+  "beta": 0.3,
+  "lr": 1e-05,
+  "group": 4,
+  "tasks": 128
+}
